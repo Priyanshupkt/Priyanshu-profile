@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyanshu Kumar | Computer Science & Web Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Priyanshu Kumar - Computer Science student, Web Developer, and AI Enthusiast featuring projects in Machine Learning and Web Technologies.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas/Glow Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Priyanshu<span>.</span></a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active" id="nav-link-hero">Home</a>
+                <a href="#about" class="nav-link" id="nav-link-about">About</a>
+                <a href="#experience" class="nav-link" id="nav-link-experience">Experience</a>
+                <a href="#education" class="nav-link" id="nav-link-education">Education</a>
+                <a href="#skills" class="nav-link" id="nav-link-skills">Skills</a>
+                <a href="#achievements" class="nav-link" id="nav-link-achievements">Achievements</a>
+                <a href="#projects" class="nav-link" id="nav-link-projects">Projects</a>
+                <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-toggle-btn" id="mobile-toggle" aria-label="Toggle Mobile Menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">WELCOME TO MY CREATIVE SPACE</span>
+                    <h1 class="hero-title">Hi, I'm <span class="highlight-text">Priyanshu Kumar</span></h1>
+                    <h2 class="hero-dynamic-text">I specialize in <span id="typing-text">Web Development</span><span class="cursor">|</span></h2>
+                    <p class="hero-description">
+                        A driven Computer Science graduate and developer passionate about crafting robust web applications, solving complex AI challenges, and designing intuitive user interfaces.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary" id="hero-btn-projects">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-blob-container">
+                        <div class="visual-blob"></div>
+                        <div class="visual-card visual-card-1">
+                            <i class="fa-solid fa-code icon-purple"></i>
+                            <div>
+                                <h4>Clean Code</h4>
+                                <p>Python, HTML5/CSS3, Java</p>
+                            </div>
+                        </div>
+                        <div class="visual-card visual-card-2">
+                            <i class="fa-solid fa-brain icon-blue"></i>
+                            <div>
+                                <h4>AI & Web Dev</h4>
+                                <p>Smart interface designs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down-indicator">
+                <a href="#about" aria-label="Scroll to About Me">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <span>Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get To Know Me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-img-container">
+                        <div class="about-decorative-frame"></div>
+                        <div class="about-img-box">
+                            <img src="profile.jpg" alt="Priyanshu Kumar Profile Picture" class="about-profile-img">
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <h3>Creating with Passion & Technical Precision</h3>
+                        <p>
+                            Driven Computer Science graduate with internship experience and specialized academic projects in Artificial Intelligence and Web Development. Skilled in Python, HTML5/CSS3, and database systems, with a demonstrated ability to implement NLP models and design intuitive interfaces. Passionate about solving complex technical challenges within a collaborative software engineering team.
+                        </p>
+                        
+                        <!-- Resume Actions -->
+                        <div class="resume-box">
+                            <div class="resume-info">
+                                <i class="fa-regular fa-file-pdf resume-icon"></i>
+                                <div>
+                                    <h4>Priyanshu_Kumar_Resume.pdf</h4>
+                                    <p class="resume-size-text">Standard CV Document</p>
+                                </div>
+                            </div>
+                            <div class="resume-actions-buttons">
+                                <a href="resume.pdf" download="Priyanshu_Kumar_Resume.pdf" class="btn btn-small btn-primary" id="btn-download-resume">
+                                    <i class="fa-solid fa-download"></i> Download
+                                </a>
+                                <a href="resume.pdf" target="_blank" class="btn btn-small btn-secondary" id="btn-view-resume">
+                                    <i class="fa-solid fa-eye"></i> View
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Highlights Grid -->
+                        <div class="about-stats-grid">
+                            <div class="stat-card">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">AI & Web Projects</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">2+</span>
+                                <span class="stat-label">Internships Done</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Certifications</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Professional Work</span>
+                    <h2 class="section-title">Internships & Experience</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="timeline">
+                    <!-- Timeline Item 1: AI Intern -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025 (1 Month)</span>
+                            <h3>Artificial Intelligence Intern</h3>
+                            <h4 class="timeline-company">Codec Technologies</h4>
+                            <p>Developed custom Python programs, gained practical experience with Object-Oriented Programming (OOP) paradigms, debugged codebases, and handled structured problem solving.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 2: Web Dev Intern -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024</span>
+                            <h3>Web Application Development Intern</h3>
+                            <h4 class="timeline-company">CodeLab System, Mangalore</h4>
+                            <p>Worked on developing standard front-end layouts and components. Collaborated with engineers to optimize client interface components.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Academic Background</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="timeline">
+                    <!-- Timeline Item 1: MCA -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025 - 2027</span>
+                            <h3>Master of Computer Applications (MCA)</h3>
+                            <h4 class="timeline-company">St Aloysius College, Mangalore</h4>
+                            <p>Continuing postgraduate education in advanced computer science applications. Currently maintaining an SGPA of 8.12.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 2: BCA -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2022 - 2025</span>
+                            <h3>Bachelor of Computer Applications (BCA)</h3>
+                            <h4 class="timeline-company">SDM College, Ujire | Mangalore University</h4>
+                            <p>Graduated with strong fundamental knowledge of software principles, scripting, databases, and general programming. Maintained a CGPA of 7.72.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I Excel At</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="skills-grid">
+                    <!-- Skill Card 1: Programming -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i class="fa-solid fa-code skill-category-icon"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="90%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Java</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="80%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>C Language</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="85%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 2: Web Technologies -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i class="fa-solid fa-laptop-code skill-category-icon"></i>
+                            <h3>Web Technologies</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>HTML5 & CSS3</span>
+                                    <span>92%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="92%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Responsive & Design Systems</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="88%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 3: Databases & Soft Skills -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i class="fa-solid fa-database skill-category-icon"></i>
+                            <h3>Database & Tools</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>MySQL / SQL</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="88%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Database Management Systems (DBMS)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Git / Github</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" data-progress="82%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Formal Qualifications</span>
+                    <h2 class="section-title">Certifications & Achievements</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+                    <div class="stat-card" style="text-align: left; padding: 1.5rem;">
+                        <i class="fa-solid fa-graduation-cap" style="font-size: 1.5rem; color: var(--color-primary); margin-bottom: 1rem; display: block;"></i>
+                        <h4 style="font-size: 1.1rem; margin-bottom: 0.3rem;">AI Foundations Associate</h4>
+                        <p style="font-size: 0.85rem; color: var(--color-primary); font-weight: 600; margin-bottom: 0.5rem;">Oracle OCI — 2025</p>
+                        <p style="font-size: 0.85rem; color: var(--color-text-muted);">Acquired foundation concepts in Oracle Cloud Infrastructure AI services and machine learning workloads.</p>
+                    </div>
+                    <div class="stat-card" style="text-align: left; padding: 1.5rem;">
+                        <i class="fa-solid fa-award" style="font-size: 1.5rem; color: var(--color-secondary); margin-bottom: 1rem; display: block;"></i>
+                        <h4 style="font-size: 1.1rem; margin-bottom: 0.3rem;">AI Fundamentals</h4>
+                        <p style="font-size: 0.85rem; color: var(--color-secondary); font-weight: 600; margin-bottom: 0.5rem;">IBM SkillsBuild</p>
+                        <p style="font-size: 0.85rem; color: var(--color-text-muted);">Validated skills in core AI architectures, prompt design, and data processing workflows.</p>
+                    </div>
+                    <div class="stat-card" style="text-align: left; padding: 1.5rem;">
+                        <i class="fa-solid fa-compass-drafting" style="font-size: 1.5rem; color: var(--color-primary); margin-bottom: 1rem; display: block;"></i>
+                        <h4 style="font-size: 1.1rem; margin-bottom: 0.3rem;">Web Design & Development</h4>
+                        <p style="font-size: 0.85rem; color: var(--color-primary); font-weight: 600; margin-bottom: 0.5rem;">NSDC</p>
+                        <p style="font-size: 0.85rem; color: var(--color-text-muted);">Structured curriculum certification covers responsive designs, web page layout structures, and styling principles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Technical Works</span>
+                    <h2 class="section-title">Academic & AI Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Projects Filters -->
+                <div class="projects-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ai">AI & ML</button>
+                    <button class="filter-btn" data-filter="web">Web Systems</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1: Spam Classification -->
+                    <div class="project-card" data-category="ai">
+                        <div class="project-img-box">
+                            <div class="project-img-placeholder gradient-1">
+                                <i class="fa-solid fa-envelope-shield"></i>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">AI & Machine Learning</span>
+                            <h3>Email Spam Classification</h3>
+                            <p>Built an end-to-end Python machine learning classification pipeline. Processes email raw text using NLP vectorizers and trains classification algorithms to detect junk mails.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>NLP</span>
+                                <span>Scikit-Learn</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Priyanshupkt/Spam-Email-Classifier.git" target="_blank" aria-label="View Project Source"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" aria-label="Live Demo Link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: College Timetable -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-img-box">
+                            <div class="project-img-placeholder gradient-2">
+                                <i class="fa-solid fa-calendar-days"></i>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Web System</span>
+                            <h3>Plannify — College Timetable System</h3>
+                            <p>Developed an interactive management scheduling engine. Resolves schedule conflicts automatically, coordinates subjects/faculty, and provides a clear grid dashboard for administration.</p>
+                            <div class="project-tags">
+                                <span>.NET</span>
+                                <span>C#</span>
+                                <span>SQL Database</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Priyanshupkt/Plannify.git" target="_blank" aria-label="View Project Source"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" aria-label="Live Demo Link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: AI Chatbot -->
+                    <div class="project-card" data-category="ai">
+                        <div class="project-img-box">
+                            <div class="project-img-placeholder gradient-3">
+                                <i class="fa-solid fa-robot"></i>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">AI & NLP</span>
+                            <h3>AI Customer Chatbot Service</h3>
+                            <p>Created an interactive AI chatbot helper using Python NLP libraries. Focuses on immediate, conversational response generation and incorporates a modern UI for chat interactions.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>NLP</span>
+                                <span>Web Interface</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Priyanshupkt/AI-customer-chatbot-service.git" target="_blank" aria-label="View Project Source"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" aria-label="Live Demo Link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Reach Out To Me</span>
+                    <h2 class="section-title">Contact</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Let's collaborate on your next big idea</h3>
+                        <p>Feel free to reach out for internship opportunities, project collaborations, or tech talks. I'm always open to discussing new ideas, software engineering systems, and creative design integrations.</p>
+                        
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:priyanshusktiwari299@gmail.com">priyanshusktiwari299@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <a href="tel:8050806729">8050806729</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <span>Mangalore, Karnataka</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://github.com/Priyanshupkt" target="_blank" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://linkedin.com/in/priyanshu-kumar-40634233a" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-box">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="form-name" required placeholder=" ">
+                                <label for="form-name">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="form-email" required placeholder=" ">
+                                <label for="form-email">Your Email</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="form-message" required placeholder=" " rows="5"></textarea>
+                                <label for="form-message">Your Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Priyanshu Kumar. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#hero">Back to Top</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
